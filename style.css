@@ -1,0 +1,63 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #1a1a2e;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.container {
+    text-align: center;
+    width: 100%;
+    max-width: 600px;
+}
+
+h1 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+    color: #e94560;
+}
+
+.contador {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.caixa-tempo {
+    background-color: #16213e;
+    padding: 20px;
+    border-radius: 10px;
+    border: 2px solid #0f3460;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.numero {
+    font-size: 2.5rem;
+    font-weight: bold;
+    color: #4361ee;
+}
+
+.legenda {
+    font-size: 0.9rem;
+    text-transform: uppercase;
+    margin-top: 5px;
+    color: #bbb;
+}
+
+@media (min-width: 600px) {
+    .contador {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}
